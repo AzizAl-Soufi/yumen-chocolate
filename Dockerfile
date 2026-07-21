@@ -9,9 +9,9 @@ WORKDIR /app
 
 RUN npm install -g serve
 
-COPY --chown=nodejs:nodejs . .
+COPY --chown=node:node . .
 
-USER nodejs
+USER node
 
 EXPOSE 5050
 
